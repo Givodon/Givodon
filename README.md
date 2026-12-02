@@ -29,6 +29,8 @@ My goal is to combine my experience in enterprise data environments with modern 
 * JavaScript and Node.js
 * Git and GitHub
 * REST APIs
+* Node JS
+* .NET
 
 **Tools & Platforms**
 

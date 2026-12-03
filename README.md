@@ -73,7 +73,7 @@ I'm always interested in connecting with other engineers, collaborating on proje
 ---
 [![Stack Overflow](https://vercel.app)](https://stackoverflow.com/users/nigel-givans)
 
-[![Stack Overflow](https://shields.io)](https://stackoverflow.com)
+
 
 
 *Building consistently. Learning continuously. Engineering for the real world.*

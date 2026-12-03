@@ -76,7 +76,7 @@ I'm always interested in connecting with other engineers, collaborating on proje
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://stackoverflow.com/users/https://stackoverflow.com/users/nigel-givans" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="https://stackoverflow.com/users/nigel-givans" height="30" width="40" /></a>
+<a href="https://stackoverflow.com/users/nigel-givans" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="https://stackoverflow.com/users/nigel-givans" height="30" width="40" /></a>
 </p>
 
 

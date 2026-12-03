@@ -1,6 +1,6 @@
 # Hi, I'm Nigel Givans 👋
 
-### Data Operations & ETL Specialist | Data Engineer | Cloud & Software Engineering| AI Specialist
+### Data Operations & ETL Specialist | Data Engineer | Developer|
 
 I'm a data professional with **7+ years of experience** in data operations, ETL pipeline monitoring, production support, and analytics infrastructure. I'm currently expanding my skills in Python, cloud data engineering, automation, and software development by building practical, hands-on projects.
 
@@ -72,6 +72,8 @@ I'm always interested in connecting with other engineers, collaborating on proje
 
 ---
 [![Stack Overflow](https://vercel.app)](https://stackoverflow.com/users/nigel-givans)
+
+[![Stack Overflow](https://shields.io)](https://stackoverflow.com)
 
 
 *Building consistently. Learning continuously. Engineering for the real world.*

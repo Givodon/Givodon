@@ -71,7 +71,7 @@ I'm always interested in connecting with other engineers, collaborating on proje
 📍 Jamaica
 
 ---
-[![Stack Overflow](https://vercel.app)](https://stackoverflow.com/users/nigel-givans)
+
 
 
 <h3 align="left">Connect with me:</h3>
